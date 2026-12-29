@@ -1,0 +1,5 @@
+build/
+build-memory/
+build-threads/
+data/
+.DS_Store
