@@ -27,10 +27,10 @@ In a second terminal:
 ```
 
 ```text
-> SET name Kashish Kapoor
+> SET name Kashish
 OK
 > GET name
-VALUE Kashish Kapoor
+VALUE Kashish
 > EXPIRE name 60
 INT 1
 > TTL name
